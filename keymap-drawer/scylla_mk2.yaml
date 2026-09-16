@@ -85,10 +85,10 @@ layers:
   - )
   - '|'
   - {t: ▽, type: trans}
-  - '-'
-  - '='
-  - _
   - +
+  - '='
+  - '-'
+  - _
   - {t: ▽, type: trans}
   - LEFT
   - DOWN
